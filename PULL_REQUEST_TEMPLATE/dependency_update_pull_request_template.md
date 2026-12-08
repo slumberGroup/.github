@@ -11,8 +11,8 @@
 
 **Code Changes Made**
 - What minor code changes were necessary to make the updated dependencies work.
-- NOTE: Any non-trivial changes must be done in a seperate PR
-- NOTE: Most changes made by SGCommon are non-trivial and must be done in a seperate PR, this includes localization changes.
+- NOTE: Any non-trivial changes must be done in a separate PR
+- NOTE: Most changes made by SGCommon are non-trivial and must be done in a separate PR, this includes localization changes.
 
 **Future Changes Needed**:
 - What code changes will be necessary to make in the future and why.  Create and link shortcut stories as needed.
@@ -21,7 +21,7 @@
 - Highlight any potential risks this update might introduce.
 
 **Dependencies Removed**
-- Often the code using a depency is removed, but the dependency is forgotten to be removed from the bundle. Double check if any can be removed.
+- Often the code using a dependency is removed, but the dependency is forgotten to be removed from the bundle. Double check if any can be removed.
 
 ## Verification
 
@@ -29,4 +29,4 @@
 
 Review: [What review the code got before this PR: who reviewed it, or the /code-review run (tier, rounds, model, head commit). List any findings left open, each with the reason.]
 
-Effort: [Added by the slumber-pr skill: agent time, prompts, and commits. Delete this line if you did not use the skill.]
+Effort: [Optional: the agent and human effort behind the PR, when a tool measured it. Delete this line otherwise.]
