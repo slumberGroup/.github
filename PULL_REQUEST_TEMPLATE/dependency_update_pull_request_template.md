@@ -1,3 +1,5 @@
+**The ask:** [What you want from the reviewer: approve the update, check one part closely (name it in plain words), or "for information only; safe to skim".]
+
 ## Overview
 
 | Dependency Name | Old Version | New Version | Release Notes URL |
@@ -21,16 +23,6 @@
 **Dependencies Removed**
 - Often the code using a depency is removed, but the dependency is forgotten to be removed from the bundle. Double check if any can be removed.
 
+## Verification
 
-## Ready to Review
-
-All of the below must pass 100% before marking the PR as Ready to Review.  Any exceptions should be explained here or in the PR comments.
-
-- ✅  All pre-submit unit tests pass
-- ✅  All linter and static analysis warnings addressed
-- ✅  All temporary testing code removed
-
-## Before Merging
-
-1. Merge the base branch (usually develop) into this branch first
-2. Rerun all formatters, linters, and pre-submit unit tests and ensure all pass
+[Anything skipped or failing first, manual or automated. Then each build and check you ran on the new versions that CI does not run, with its result. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
