@@ -27,6 +27,8 @@
 
 [Every link in one place: the Shortcut story, Notion pages, Bugsnag errors, Figma, related PRs.]
 
+Shortcut:
+
 Notion:
 
 Bugsnag:
@@ -37,7 +39,7 @@ Bugsnag:
 
 ## Manual Testing
 
-[Anything skipped or failing first. Then each test you ran, with its result. For app changes, add the device or simulator, the OS version, and the accessibility checks.]
+[Anything skipped or failing first. Then each test you ran, with its result. For app changes, add the device or simulator, the OS version, and the accessibility checks. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
 
 Reviewer, please add a comment to the PR of any other additional manual tests that would be valuable to consider.
 
