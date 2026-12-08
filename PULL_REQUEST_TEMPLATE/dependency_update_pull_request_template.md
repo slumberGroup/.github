@@ -26,3 +26,7 @@
 ## Verification
 
 [Anything skipped or failing first, manual or automated. Then each build and check you ran on the new versions that CI does not run, with its result. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
+
+Review: [What review the code got before this PR: who reviewed it, or the /code-review run (tier, rounds, model, head commit). List any findings left open, each with the reason.]
+
+Effort: [Added by the slumber-pr skill: agent time, prompts, and commits. Delete this line if you did not use the skill.]

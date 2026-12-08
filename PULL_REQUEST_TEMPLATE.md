@@ -4,6 +4,9 @@
 - Make the title state the outcome, so it makes sense on its own in a list: "fix(billing): stop double-charging renewals", not "fix: update billing service".
 - Delete all instructions inside of [brackets] and delete all sections that don’t apply.]
 
+> [!IMPORTANT]
+> [Only for a notice the reviewer must see first: a tracking plan change that needs the analytics owner's approval, a breaking change, or an action needed before merge. For a stacked PR, add "Stacked on #<number>. Merge that PR first." Delete this alert when there is none.]
+
 ## After Merging
 
 [Only when a person must do something by hand after the merge: apply a migration, set a secret or environment variable, change infrastructure, upload a build. Use numbered steps.]
@@ -14,9 +17,11 @@
 
 [One plain sentence: what changes, and for whom (users, the system, or the team). Then at most 5 bullets on what is different now, named by behavior, not by file.]
 
-**Risk:** [What could break, who it reaches, and how a problem would show up. If the change is contained, say so in one line.]
+**Risk:** [What could break, who it reaches, and how a problem would show up. If the change is contained, say so in one line. For an app change: a shipped build cannot be rolled back and old versions stay in use for months, so say what users see if it is wrong, whether it still works with the server, and the Statsig gate if one covers it.]
 
 **Assumptions:** [Name the 1-3 choices you made without a clear answer from the story or the team. Examples: a default value, who counts as a subscriber. A reviewer may want to change these. Delete this line when there are none.]
+
+**Analytics:** [Only when the change touches event tracking: each event, the change, and why. Name the existing event you re-use. Delete this line when tracking does not change.]
 
 **Where to look:** [For a large diff: the one or two files that need real attention, and the parts that are safe to skim.]
 
@@ -30,7 +35,7 @@
 
 ## Context
 
-[Every link in one place: the Shortcut story, Notion pages, Bugsnag errors, Figma, related PRs.]
+[Every link in one place: the Shortcut story, Notion pages, Bugsnag errors, Figma, the plan, the QA report, related PRs, and linked submodule PRs.]
 
 Shortcut:
 
@@ -46,6 +51,10 @@ Bugsnag:
 - For a behavior change with no screen (an API, a job, a CLI), show before and after: a short request and response, log lines, or command output.
 - If the change alters behavior and adds no automated tests, say why.
 - Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
+
+Review: [What review the code got before this PR: who reviewed it, or the /code-review run (tier, rounds, model, head commit). List any findings left open, each with the reason.]
+
+Effort: [Added by the slumber-pr skill: agent time, prompts, and commits. Delete this line if you did not use the skill.]
 
 ## Screenshots/Videos
 
