@@ -20,17 +20,3 @@
 
 **Dependencies Removed**
 - Often the code using a depency is removed, but the dependency is forgotten to be removed from the bundle. Double check if any can be removed.
-
-
-## Ready to Review
-
-All of the below must pass 100% before marking the PR as Ready to Review.  Any exceptions should be explained here or in the PR comments.
-
-- ✅  All pre-submit unit tests pass
-- ✅  All linter and static analysis warnings addressed
-- ✅  All temporary testing code removed
-
-## Before Merging
-
-1. Merge the base branch (usually develop) into this branch first
-2. Rerun all formatters, linters, and pre-submit unit tests and ensure all pass
