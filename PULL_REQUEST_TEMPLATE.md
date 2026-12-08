@@ -1,7 +1,7 @@
 [Instructions:
 - Your reviewer has little context and often decides from this description more than from the diff. Write so they can decide in about a minute: what changes, why, why now, is it worth it, and what could break.
-- Use plain words. Keep class, function and file names for **Where to look**.
-- Make the title state the outcome, so it makes sense on its own in a list: "Stop double-charging renewals", not "Update billing service".
+- Use plain words. Keep class, function and file names for **Where to look** and for code blocks in **Verification**.
+- Make the title state the outcome, so it makes sense on its own in a list: "fix(billing): stop double-charging renewals", not "fix: update billing service".
 - Delete all instructions inside of [brackets] and delete all sections that don’t apply.]
 
 ## After Merging
@@ -10,13 +10,13 @@
 
 ## Description
 
-**The ask:** [What you want from the reviewer: approve the direction, check one part closely (name it), or "FYI; safe to skim".]
+**The ask:** [What you want from the reviewer: approve the direction, check one part closely (name it in plain words), or "for information only; safe to skim".]
 
 [One plain sentence: what changes, and for whom (users, the system, or the team). Then at most 5 bullets on what is different now, named by behavior, not by file.]
 
 **Risk:** [What could break, who it reaches, and how a problem would show up. If the change is contained, say so in one line.]
 
-**Assumptions:** [The 1-3 choices you made without a clear answer from the story or the team, such as a default value or who counts as a subscriber. A reviewer may want to change these.]
+**Assumptions:** [Name the 1-3 choices you made without a clear answer from the story or the team. Examples: a default value, who counts as a subscriber. A reviewer may want to change these. Delete this line when there are none.]
 
 **Where to look:** [For a large diff: the one or two files that need real attention, and the parts that are safe to skim.]
 
@@ -40,7 +40,12 @@ Bugsnag:
 
 ## Verification
 
-[How you know the change works, beyond CI. Anything skipped or failing first, manual or automated. Then each check CI does not run, with its result: a QA run, a device or simulator check (with the OS version and the accessibility checks), a call against a real service. For a behavior change with no screen (an API, a job, a CLI), show before and after: a short request and response, log lines, or command output. If the change alters behavior and adds no automated tests, say why. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
+[How you know the change works, beyond CI.
+- List anything skipped or failing first, manual or automated.
+- Then list each check CI does not run, with its result. Examples: a QA run, a device or simulator check with the OS version and accessibility checks, a call against a real service.
+- For a behavior change with no screen (an API, a job, a CLI), show before and after: a short request and response, log lines, or command output.
+- If the change alters behavior and adds no automated tests, say why.
+- Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
 
 ## Screenshots/Videos
 
