@@ -55,7 +55,7 @@ Bugsnag:
 
 Review: [What review the code got before this PR: who reviewed it, or the /code-review run (tier, rounds, model, head commit). List any findings left open, each with the reason.]
 
-Effort: [Optional: the agent and human effort behind the PR, when a tool measured it. Give the work before the PR opened and the work after it (review fixes and later changes) as two parts, and update the line after each push. Delete this line otherwise.]
+Effort: [Optional: the agent and human effort behind the PR, when a tool measured it. When work happens after the PR opens (review fixes, later changes), give it as a second part, apart from the work before, and update the line after each push. Delete this line otherwise.]
 
 ## Screenshots/Videos
 
