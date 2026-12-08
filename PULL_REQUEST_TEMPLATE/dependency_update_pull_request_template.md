@@ -21,6 +21,6 @@
 **Dependencies Removed**
 - Often the code using a depency is removed, but the dependency is forgotten to be removed from the bundle. Double check if any can be removed.
 
-## Testing
+## Verification
 
-[Anything skipped or failing first. Then each build and test you ran on the new versions, with its result. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
+[Anything skipped or failing first, manual or automated. Then each build and check you ran on the new versions that CI does not run, with its result. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]

@@ -33,11 +33,9 @@ Notion:
 
 Bugsnag:
 
-## Manual Testing
+## Verification
 
-[Anything skipped or failing first. Then each test you ran, with its result. For app changes, add the device or simulator, the OS version, and the accessibility checks. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
-
-Reviewer, please add a comment to the PR of any other additional manual tests that would be valuable to consider.
+[How you know the change works, beyond CI. Anything skipped or failing first, manual or automated. Then each check CI does not run, with its result: a QA run, a device or simulator check (with the OS version and the accessibility checks), a call against a real service. If the change alters behavior and adds no automated tests, say why. Confirm that no temporary test or debug code is left and that the change adds no new linter warnings.]
 
 ## Screenshots/Videos
 
